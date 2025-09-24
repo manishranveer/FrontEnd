@@ -1,0 +1,11 @@
+@if (isMobileView) {
+  <div class="mobile-content-container">
+    <router-outlet></router-outlet>
+  </div>
+  <app-navigation-mobile></app-navigation-mobile>
+} @else {
+  <app-navigation-desktop></app-navigation-desktop>
+  <div class="desktop-content-container">
+    <router-outlet></router-outlet>
+  </div>
+}
